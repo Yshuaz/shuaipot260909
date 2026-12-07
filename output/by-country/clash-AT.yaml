@@ -76,7 +76,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇹 AT 08 - xiaohe
   type: vmess
   server: 154.47.19.225
@@ -116,7 +116,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
